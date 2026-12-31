@@ -10,4 +10,4 @@ def delete_at(my_list=[], idx=0):
             else:
                 new_list.append(my_list[i])
         my_list = new_list[:]
-        return new_list
+        return my_list
